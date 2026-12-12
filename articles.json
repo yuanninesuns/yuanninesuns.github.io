@@ -19,6 +19,14 @@
     "src": "articles/journey/welcome-01.md"
   },
   {
+    "title": "时间的流速",
+    "category": "journey",
+    "date": "2026-12-12",
+    "excerpt": "为什么小时候总觉得时间过得很慢，而长大以后，一天却仿佛只剩下了几个小时……",
+    "tags": ["体验", "精神", "探索"],
+    "src": "articles/journey/flow-of-time-01.md"
+  },
+  {
     "title": "不必等到尘埃落定，才允许自己心安",
     "category": "journey",
     "date": "2026-10-17",
