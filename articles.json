@@ -22,7 +22,7 @@
     "title": "时间的流速",
     "category": "journey",
     "date": "2026-12-12",
-    "excerpt": "为什么小时候总觉得时间过得很慢，而长大以后，一天却仿佛只剩下了几个小时……",
+    "excerpt": "慢下来，偶尔无所事事，偶尔允许自己浪费一点时间……",
     "tags": ["体验", "精神", "探索"],
     "src": "articles/journey/flow-of-time-01.md"
   },
@@ -48,7 +48,7 @@
     "date": "2026-10-03",
     "categoryPinned": true,
     "categoryPinOrder": 1,
-    "excerpt": "只买低位，一看基本面错杀，二看想象空间……",
+    "excerpt": "只买低位，一看基本面错杀，二看想象空间；指数->板块->个股……",
     "tags": ["探索", "财富"],
     "src": "articles/finance/finance-01.md"
   },
@@ -64,7 +64,7 @@
     "title": "资产理论：人生的本质，是创造、积累与购买资产",
     "category": "finance",
     "date": "2026-11-01",
-    "excerpt": "我尝试用一个公式来描述人的一生：资产理论……",
+    "excerpt": "把你有限的时间投入到创造价值、偶尔的维护资产，而不是使用资产上去……",
     "tags": ["探索", "财富"],
     "src": "articles/finance/asset-theory-01.md"
   },
@@ -72,7 +72,7 @@
     "title": "一句话",
     "category": "journey",
     "date": "2026-10-03",
-    "excerpt": "守得云开见月明、不要怕，不要悔、流水不争先……",
+    "excerpt": "流水不争先，争的是滔滔不绝……",
     "tags": ["修炼", "精神"],
     "src": "articles/journey/career-01.md"
   },
@@ -80,7 +80,7 @@
     "title": "阿邦的奶奶",
     "category": "emotion",
     "date": "2020-01-11",
-    "excerpt": "阿邦的奶奶是两年前过世的，死于胃癌。奶奶家有一辆比阿邦年纪还大一轮的自行车……",
+    "excerpt": "阿邦不死，奶奶不死……",
     "tags": ["体验", "精神", "修炼"],
     "src": "articles/emotion/love-01.md"
   },
